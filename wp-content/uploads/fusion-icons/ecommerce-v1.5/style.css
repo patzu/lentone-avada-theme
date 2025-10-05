@@ -1,0 +1,93 @@
+@font-face {
+  font-family: 'ecommerce';
+  src:  url('fonts/ecommerce.eot?36xtx8');
+  src:  url('fonts/ecommerce.eot?36xtx8#iefix') format('embedded-opentype'),
+    url('fonts/ecommerce.ttf?36xtx8') format('truetype'),
+    url('fonts/ecommerce.woff?36xtx8') format('woff'),
+    url('fonts/ecommerce.svg?36xtx8#ecommerce') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="ecommerce-"], [class*=" ecommerce-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'ecommerce' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ecommerce-warning:before {
+  content: "\e90f";
+}
+.ecommerce-check:before {
+  content: "\e910";
+}
+.ecommerce-arrow:before {
+  content: "\e911";
+}
+.ecommerce-envelope:before {
+  content: "\e912";
+}
+.ecommerce-phone-2:before {
+  content: "\e913";
+}
+.ecommerce-close:before {
+  content: "\e914";
+}
+.ecommerce-bars:before {
+  content: "\e915";
+}
+.ecommerce-Cart:before {
+  content: "\e90d";
+}
+.ecommerce-Menu-2:before {
+  content: "\e90e";
+}
+.ecommerce-Computer:before {
+  content: "\e900";
+}
+.ecommerce-Controller:before {
+  content: "\e901";
+}
+.ecommerce-Keyboard:before {
+  content: "\e902";
+}
+.ecommerce-Laptop:before {
+  content: "\e903";
+}
+.ecommerce-Monitor:before {
+  content: "\e904";
+}
+.ecommerce-Mouse:before {
+  content: "\e905";
+}
+.ecommerce-Phone:before {
+  content: "\e906";
+}
+.ecommerce-Printer:before {
+  content: "\e907";
+}
+.ecommerce-Speaker:before {
+  content: "\e908";
+}
+.ecommerce-Tablet:before {
+  content: "\e909";
+}
+.ecommerce-TV:before {
+  content: "\e90a";
+}
+.ecommerce-Watch:before {
+  content: "\e90b";
+}
+.ecommerce-menu:before {
+  content: "\e90c";
+}
